@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 About Me<br><br>Hi, I'm Ankitha - Computer Science Engineering student who enjoys building simple and <br>practical solutions for real-world problems.<br><br>💡 I believe technology should make things easier, not more complicated.<br><br>🚀 What I’m building:<br><br>* Smart campus Resources optimization<br>* Kirana Shop Management System 🛒<br><br>📚 Currently learning:<br><br>* C, java programming<br>* Web development (HTML, CSS, JavaScript)<br>* Basics of system design<br><br>🎯 Goal:<br>To become a developer who builds impactful and user-friendly applications that people can rely on in daily life
+👋 About Me<br><br>Hi, I'm Ankitha - Computer Science Engineering student who enjoys building simple and <br>practical solutions for real-world problems.<br><br>💡 I believe technology should make things easier, not more complicated.<br><br>🚀 What I’m building:<br><br>* Smart campus Resources optimization<br>* Kirana Shop Management System 🛒<br><br>📚 Currently learning:<br><br>* C, java programming<br>* Web development (HTML, CSS, JavaScript)<br>* Basics of system design<br><br>🎯 Goal:<br>To become a developer who builds impactful and user-friendly applications that people can rely on in daily life.
 
 
 ## 🌐 Socials:
